@@ -32,9 +32,10 @@ During data processing in the migrator, a number of reports are also generated f
 
 Among the reports shared with the data publishers are those for duplicate or missing catalog numbers, years, months, and days out of range, for non-standard geographic regions names and indeterminate geography, for non-standard taxonomic names at ranks from genus and higher, for changes made in the published data versus the verbatim original, and for non-printing characters in the data content that compromise data integrity when formatted for sharing as CSV files.
 
-### Migration Schedules and Upgrades
+### Publication on IPT
+The results of the migrator are CSV files suitable for upload as Occurrence Core data sources on an instance of an Integrated Publishing Toolkit (IPT), with optional extensions. VertNet supports a Media extension to link occurrence records to related media. VertNet does not process or host the media files, only the metadata associated with them.
 
-### Migration Result Publication on IPT
+VertNet facilitates data publishing by hosting an instance of the IPT (http://ipt.vertnet.org/), where organizations can manage the data set and associated metadata. Some organizations participating in VertNet opt to host their own instance of an IPT. VertNet as a portal only harvests (https://github.com/VertNet/gulo/wiki/Harvest-Workflow) and indexes (https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow) Darwin Core archives from IPT instances.
 
 ### Migrator Archive
 
