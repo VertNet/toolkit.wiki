@@ -12,7 +12,7 @@ Wiki: https://github.com/VertNet/webapp/wiki
 * Harvest History: https://vertnet.cartodb.com/tables/resource_staging (harvestfolder column)
 
 ### Indexing
-* Index wiki: (this page)
+* Index wiki: https://github.com/VertNet/dwc-indexer/wiki
 * Index Workflow: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow 
 * Index List: https://github.com/VertNet/dwc-indexer/wiki/Index-List
 
