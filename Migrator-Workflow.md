@@ -10,9 +10,9 @@ This Github repository contains the latest version of the Migrator template. The
 ### Migrator Customization
 Almost every data source is unique and requires some customized treatment to transform it into Simple Darwin Core (plus an optional Media extension) ready for upload into an IPT resource. The majority of the customization occurs in queries and macros in two Access databases in the templates folder. 
 
-The first database, with a name of the form DWC2ExtractTemplate-Aves.mdb (for a bird data source) is used to link to the original data source and do the preliminary steps to get those original data into Darwin Core fields. At a certain point within the process (the macro 
+The first database, with a name of the form DWC2ExtractTemplate-Aves.mdb (for a bird data source) is used to link to the original data source and do the preliminary steps to get those original data into Darwin Core fields. At a certain point in the process (within the macro "Do DwC2 Migration") the steps act on a table representing the Simple Darwin Core and this part is the same for all data sets.
 
-README - MigratorPrepSteps.txt
+The description of the steps to take to customize a migrator for a new data set are given in the file "README - MigratorPrepSteps.txt" (https://raw.githubusercontent.com/VertNet/toolkit/develop/README%20-%20MigratorPrepSteps.txt).
 
 ### Vocabularies
 
