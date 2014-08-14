@@ -14,7 +14,16 @@ The first database, with a name of the form DWC2ExtractTemplate-Aves.mdb (for a 
 
 The description of the steps to take to customize a migrator for a new data set are given in the file "README - MigratorPrepSteps.txt" (https://raw.githubusercontent.com/VertNet/toolkit/develop/README%20-%20MigratorPrepSteps.txt).
 
+The second database, AggregatorTemplate.mdb, contains queries and a macro ("Aggregate and Export") to join together distinct migrated data sources and create an aggregate Simple Darwin Core Occurrence CSV file ready for upload to a resource on IPT. The Aggregator must be invoked to create the Darwin Core CSV file even if there is only one data source. The macro must be modified to include the relevant migrated data sources (any combination of Aves, Eggs, Fish, Herps, Mammals, Fossils, and Verts.
+
 ### Vocabularies
+The Migrator links to a Vocabulary database (VertNetVocabularies.mdb), which must be located in the source folder of the migrator before a migrator is run. The Vocabulary database contains tables of lookups for various Darwin Core terms or combinations of terms, providing standardized values for verbatim values of terms found in source data. The Vocabulary lookup tables are populated whenever a migrator is run, placing values never before encountered in the vocabulary lookup tables. These new values must be vetted by someone with management authority over the vocabularies, with standard values provided for each new term.
+
+The Vocabularies are consulted in the course of the migrator process to replace non-standard values of terms with their standard equivalents. In order to make sure that the standard values are included, the migrator has to be run once to populate the Vocabulary database with hitherto unknown values, then again after those values have been resolved to make the substitutions.
+
+To resolve vocabularies, there is a separate Access database, VertNetVocabulariesManager.mdb. This database links to the tables in VertNetVocabularies.mdb and has a number of queries and macros to facilitate the management of the vocabularies.
+
+CSV file exports of the latest contents of the Vocabulary lookup tables are kept in the DWCVocabs Github repository at https://github.com/tucotuco/DwCVocabs/tree/master/vocabs. These are pushed to Github following any new vocabulary resolution, usually following the creation of a migrator for a new data source.
 
 ### Data Quality Reports
 
