@@ -25,13 +25,17 @@ To resolve vocabularies, there is a separate Access database, VertNetVocabularie
 
 CSV file exports of the latest contents of the Vocabulary lookup tables are kept in the DWCVocabs Github repository at https://github.com/tucotuco/DwCVocabs/tree/master/vocabs. These are pushed to Github following any new vocabulary resolution, usually following the creation of a migrator for a new data source.
 
-### Data Quality Reports
+### Review
+The Simple Darwin Core CSV file (and optional Media Extension CSV file) are shared for review with the data publisher by putting the output of the migration process into the shared Dropbox folder before being uploaded to the IPT and made public. This allows the data publisher to get an idea of how the data will appear before authorizing their release.
+
+During data processing in the migrator, a number of reports are also generated for each data source and placed in the reports folder. These reports show where potential problems with data quality, formatting, or standardization have been found. These reports are shared with the data publisher prior to the first publication of the data set to the IPT so that the data publisher can determine if they would like to make changes at the source based on these reports before publishing the data. The data are published once the original data are deemed suitable for publication, perhaps after multiple cycles of running the migrator and review.
+
+Among the reports shared with the data publishers are those for duplicate or missing catalog numbers, years, months, and days out of range, for non-standard geographic regions names and indeterminate geography, for non-standard taxonomic names at ranks from genus and higher, for changes made in the published data versus the verbatim original, and for non-printing characters in the data content that compromise data integrity when formatted for sharing as CSV files.
 
 ### Migration Schedules and Upgrades
 
 ### Migration Result Publication on IPT
 
 ### Migrator Archive
-
 
 
