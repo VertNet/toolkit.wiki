@@ -25,9 +25,8 @@ Use the mapping file to create Darwin Cloud Occurrence file by doing the followi
 * omit all fields mapped to "omit"
 * set the value of that explicitly mapped-to field to be the value of the mapped-from field unless that field already exists for the record, in which case, append the value (Note: this doesn not account for situations such as preparations where the fields are named parts (Skin, Skull) and the values are True or False).
 * for a key in the Occurrence file that is not in the mapping list
-** if the key is a Darwin Cloud term, set the value of Darwin Cloud term
+* ** if the key is a Darwin Cloud term, set the value of Darwin Cloud term
 ** if the key is not a Darwin Cloud term, append a dynamicProperty whose key is the given key
-
 
 ## Darwin Cloud terms
 * Occurrence
@@ -35,6 +34,6 @@ Use the mapping file to create Darwin Cloud Occurrence file by doing the followi
 * Identification
 * Taxon
 * Location
-** Depth
-** Elevation
-** Georeference
+* * Depth
+* * Elevation
+* * Georeference
