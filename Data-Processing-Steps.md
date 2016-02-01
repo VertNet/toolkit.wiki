@@ -34,6 +34,6 @@ Use the mapping file to create Darwin Cloud Occurrence file by doing the followi
 * Identification
 * Taxon
 * Location
-* * Depth
+* *  Depth
 * * Elevation
 * * Georeference
