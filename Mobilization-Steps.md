@@ -22,6 +22,7 @@ Wiki: https://github.com/VertNet/webapp/wiki
 * Post-Harvest Workflow: https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow
 * Post-Harvest Processing History: https://console.cloud.google.com/storage/browser/vertnet-harvesting/processed/?project=vertnet-portal
 * Post-Harvesting BigQuery Snapshot: https://bigquery.cloud.google.com/table/vertnet-portal:dumps.vertnet_latest
+* Post-Harvest Taxon Snapshot creation: https://github.com/VertNet/post-harvest-processor/wiki/Making-Snapshots
 
 ### Indexing
 * Index wiki: https://github.com/VertNet/dwc-indexer/wiki
