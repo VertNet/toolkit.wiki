@@ -18,8 +18,8 @@ Wiki: https://github.com/VertNet/webapp/wiki
 * Harvest Queue: https://github.com/VertNet/tasks/issues?q=is%3Aissue+is%3Aopen+label%3Aharvest
 
 ### Post-Harvest Processing
-* Post-Harvest wiki: https://github.com/VertNet/gulo/wiki
-* Post-Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
+* Post-Harvest wiki: https://github.com/VertNet/post-harvest-processor/wiki
+* Post-Harvest Workflow: https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow
 * Post-Harvest Processing History: https://console.cloud.google.com/storage/browser/vertnet-harvesting/processed/?project=vertnet-portal
 * Post-Harvesting BigQuery Snapshot: https://bigquery.cloud.google.com/table/vertnet-portal:dumps.vertnet_latest
 
