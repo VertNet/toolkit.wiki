@@ -1,5 +1,5 @@
 ### VertNet Portal 
-Wiki: https://github.com/VertNet/webapp/wiki
+* Portal Documentation: https://github.com/VertNet/webapp/wiki/VertNet-Portal
 
 ### Migrating
 * Migrator Workflow: https://github.com/VertNet/toolkit/wiki/Migrator-Workflow
