@@ -39,3 +39,6 @@ VertNet facilitates data publishing by hosting an instance of the IPT (http://ip
 
 ### Migrator Maintenance
 VertNet maintains an archive of customized migrators for all of the data sources from organizations who opt to avail themselves of this service. New innovations are developed with each new migrator customization. These innovations are captured in the template (and in this Github repository) and are logged in the ChangeLog.txt file (https://raw.githubusercontent.com/VertNet/toolkit/develop/ChangeLog.txt). Recently, the version of the migrator (based on the date of the last change in the change log), has been incorporated in the naming of the migrator archive. Old migrators are upgraded to the capabilities of the most recent version when a new data migration needs to be done as a result of newly available data. Otherwise, migrators need only be modified if the underlying data source has a change in its data structure, or if the contributing data publisher requires a change in data processing rules.
+
+### The migrators graphically:
+![](https://drive.google.com/open?id=0B4sIKK7qrRVINkdzRjlTWlJ4OGs)
