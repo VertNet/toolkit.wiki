@@ -49,4 +49,4 @@ So far, VertNet has maintained an archive of customized migrators for all of the
 VertNet has also maintained the vocabulary files. Currently, as more people is using the migrators, we are exploring ways to make the vocabularies a contribution effort, taking advantage of the vocabularies resolution from all participants and finding new ways to merge the standardized values for everyone to use.
 
 ### The migrators graphically:
-![](https://drive.google.com/uc?export=download&id=0B4sIKK7qrRVINkdzRjlTWlJ4OGs)
+![](https://drive.google.com/uc?export=download&id=0B4sIKK7qrRVIdmVEdGd0N3hNYVk)
