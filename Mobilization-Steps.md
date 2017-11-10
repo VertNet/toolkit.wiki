@@ -34,7 +34,22 @@ The data mobilization workflow for VertNet involves the following steps:
 
 * Pre-publication data preparation with VertNet toolkit ("migrator"): https://github.com/VertNet/toolkit/wiki
 * Publish to IPT:  http://ipt.vertnet.org:8080/ipt/
-* Update data set metadata in VertNet CartoDB tables 'resource' and 'resource_staging'
+* Update data set metadata in VertNet Carto resource_staging table. When complete, use the SQL window to execute
+```
+DELETE from resource
+```
+
+, then 
+
+```
+INSERT INTO resource
+(
+cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, orgname, description, emlrights, contact, email, icode, ipt, count, citation, networks, collectioncount, orgcountry, orgstateprovince, orgcity, source_url, migrator, license, lastindexed, gbifdatasetid, gbifpublisherid, doi) 
+SELECT 
+cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, orgname, description, emlrights, contact, email, icode, ipt, count::integer, citation, networks, collectioncount, orgcountry, orgstateprovince, orgcity, source_url, migrator, license, lastindexed, gbifdatasetid, gbifpublisherid, doi 
+from resource_staging 
+where ipt=True and networks like '%Vert%' 
+```
 * Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 * Update harvestfolder field in VertNet CartoDB table 'resource_staging'
 * Export resource_staging.csv from CartoDB
