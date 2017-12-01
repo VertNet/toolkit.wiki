@@ -21,7 +21,8 @@ The second database, named AggregatorTemplate.mdb, contains queries and a macro 
 The description of the steps to take to customize a migrator for a new data set and to how to run each step are given in the file "README_Instructions for use_EN.pdf" in the code page of this repository.
 
 ### Vocabularies
-The Migrator links to and uses a Vocabulary database, ([VocabulariesMaster.mdb](https://github.com/tucotuco/DwCVocabs/tree/master/master)). The Vocabulary database contains lookup tables for various individual and combined Darwin Core terms and provides standardized values for verbatim values of terms found in source data. The Vocabulary lookup tables are populated whenever a migrator is run, placing values never before encountered in the vocabulary lookup tables. These new values must be vetted by someone with management authority over the vocabularies and standard values added for each new term.
+The Migrator links to and uses a Vocabulary database, ([VocabulariesMaster.mdb](https://github.com/VertNet/DwCVocabs
+)). The Vocabulary database contains lookup tables for various individual and combined Darwin Core terms and provides standardized values for verbatim values of terms found in source data. The Vocabulary lookup tables are populated whenever a migrator is run, placing values never before encountered in the vocabulary lookup tables. These new values must be vetted by someone with management authority over the vocabularies and standard values added for each new term.
 
 Vocabularies are consulted during the course of the migration process to replace non-standard values or terms with their standard equivalents. In order to make sure that the standard values are included, the migrator has to be run once to populate the Vocabulary database with hitherto unknown values, then again after those values have been resolved to make the substitutions.
 
