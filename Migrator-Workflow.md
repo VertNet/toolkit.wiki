@@ -18,7 +18,7 @@ The first of these databases is named “DwC2ExtractTemplate-XXXX.mdb”, where 
 
 The second database, named AggregatorTemplate.mdb, contains queries and a macro ("Aggregate and Export") to combine distinct data sources and create an aggregate Simple Darwin Core Occurrence CSV file that is ready for upload to a resource on an IPT. The Aggregator must be invoked to create the Darwin Core CSV file even if there is only one data source. The macro must be modified to include the relevant migrated data sources (any combination of “Audio”, "Aves", "Eggs", “Ent”, "Fish", "Fossils", “Fungi”, "Herps", “Inverts”, "Mammals", “Plants”, "Verts").
 
-The description of the steps to take to customize a migrator for a new data set and to how to run each step are given in the file ["README - MigratorPrepSteps.txt"](https://raw.githubusercontent.com/VertNet/toolkit/develop/README%20-%20MigratorPrepSteps.txt).
+The description of the steps to take to customize a migrator for a new data set and to how to run each step are given in the file "README_Instructions for use_EN.pdf" in the code page of this repository.
 
 ### Vocabularies
 The Migrator links to and uses a Vocabulary database, ([VocabulariesMaster.mdb](https://github.com/tucotuco/DwCVocabs/tree/master/master)). The Vocabulary database contains lookup tables for various individual and combined Darwin Core terms and provides standardized values for verbatim values of terms found in source data. The Vocabulary lookup tables are populated whenever a migrator is run, placing values never before encountered in the vocabulary lookup tables. These new values must be vetted by someone with management authority over the vocabularies and standard values added for each new term.
