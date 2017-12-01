@@ -10,7 +10,7 @@ crean reportes que detallan problemas potenciales y recomiendan cambios para hac
  
 
 ### Plantillas del Migrador
-El siguiente repositorio en Github contiene la última versión de la [plantilla del migrador]   (https://github.com/VertNet/toolkit). 
+El siguiente repositorio en Github contiene la última versión de la [plantilla del migrador](https://github.com/VertNet/toolkit). 
 Para determinar la versión de la plantilla se puede consultar la fecha de la entrada más reciente en el archivo [ChangeLog.txt](https://raw.githubusercontent.com/VertNet/toolkit/develop/ChangeLog.txt). Cada cambio que se realiza en la plantilla es registrada en este archivo, de modo que sea sencillo actualizarse a versiones más nuevas del migrador mirando los cambios que han sido incorporados en la plantilla desde la creación de la primera versión del migrador.
 La plantilla consiste en bases de datos de Access, scripts y carpetas de archivos utilizados para procesar los datos fuente y obtener archivos listos para transferir a un recurso en una instancia del Integrated Publishing Toolkit de GBIF (IPT). La plantilla es la base de cada migrador y es personalizada para cada recurso distinto en el IPT. El migrador puede combinar múltiples conjuntos de datos en un conjunto de datos agregado para poder crear un recurso único en el IPT.
 
@@ -30,7 +30,7 @@ Los vocabularios son consultados durante el curso del proceso de migración de d
 
 Para resolver los vocabularios, existe una base de datos en Access separada, VocabulariesManager.mdb. Esta base de datos enlaza a las tablas en VocabulariesMaster.mdb y tiene una serie de consultas y macros para facilitar el manejo de los vocabularios.
 
-Los contenidos más actualizados de las tablas de búsqueda de los Vocabularios son exportados como archivos CSV y mantenidos en el repositorio en GitHub DwCVocabs: [vocabs](https://github.com/VertNet/DwCVocabs)
+Los contenidos más actualizados de las tablas de búsqueda de los Vocabularios son exportados como archivos CSV y mantenidos en el repositorio en GitHub DwCVocabs: [vocabs](https://github.com/VertNet/DwCVocabs).
 Estos archivos son actualizados en GitHub luego de cada nueva resolución de vocabularios, usualmente luego de la creación de un migrador para una nueva fuente de datos.
 
 
@@ -54,4 +54,4 @@ VertNet ha mantenido también archivos de vocabularios. Actualmente, a medida qu
 
 
 ### Los migradores, gráficamente:
-![](https://drive.google.com/uc?export=download&id=0B4sIKK7qrRVIdmVEdGd0N3hNYVk)
+![](https://drive.google.com/uc?export=download&id=0B4sIKK7qrRVIYzhMejcxa1FOWU0)
